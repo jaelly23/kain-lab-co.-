@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kain-LAB Co.</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="home-container">
+            <!-- TEXT -->
+            <div class="home-text">
+                <h4 class="company-name">Kain-LAB Co.</h4>
+
+                <h1 class="product-name">
+                    The Combo <span>Theory</span>
+                </h1>
+
+                <p class="tagline">
+                    Test the theory. Taste the results.
+                </p>
+
+                <p class="description">
+                    A build-your-own meal experience where science meets flavor.
+                    Choose your rice, main course, and toppings to create
+                    the perfect combination.
+                </p>
+                <div class="home-buttons">
+                    <a href="#builder" class="btn primary-btn">Start Your Combo</a>
+                </div>
+            </div>
+            <!-- LOGO / PRODUCT IMAGE -->
+            <div class="home-image">
+                <!-- Replace with your product logo -->
+                <img src="images/PRODUCT LOGO.png" alt="The Combo Theory Logo" class="logo-round">
+            </div>
+        </div>
+    </section>
+
+<section class="builder" id="builder">
+
+    <h2 class="section-title">Build Your Combo</h2>
+
+    <!-- STEP 1: RICE -->
+    <div class="step active" data-step="rice">
+        <h3>Step 1: Choose Rice</h3>
+        <div class="options">
+            <div class="option-card" data-step="rice" data-value="Plain Rice" data-price="115">
+                <img src="images/PLAIN RICE.png" alt="Plain Rice">
+                <p>Plain Rice</p>
+            </div>
+
+            <div class="option-card" data-step="rice" data-value="Fried Rice" data-price="130">
+                <img src="images/FRIED RICE.png" alt="Fried Rice">
+                <p>Fried Rice</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 2: MAIN COURSE -->
+    <div class="step disabled" data-step="main">
+        <h3>Step 2: Main Course</h3>
+        <div class="options">
+            <div class="option-card" data-step="main" data-value="Beef Patty">
+                <img src="images/BEEF PATTY.png" alt="Beef Patty">
+                <p>Beef Patty</p>
+            </div>
+
+            <div class="option-card" data-step="main" data-value="Chicken Fingers">
+                <img src="images/CHICKEN GINGERS.png" alt="Chicken Fingers">
+                <p>Chicken Fingers</p>
+            </div>
+
+            <div class="option-card" data-step="main" data-value="Beef Loaf">
+                <img src="images/BEEF LOAF.png" alt="Beef Loaf">
+                <p>Beef Loaf<br><small>Sweet & Savory</small></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 3: SAUCE -->
+    <div class="step disabled" data-step="sauce">
+        <h3>Step 3: Sauce</h3>
+        <div class="options">
+            <div class="option-card" data-step="sauce" data-value="Gravy">
+                <img src="images/GRAVY.png" alt="Gravy">
+                <p>Gravy</p>
+            </div>
+
+            <div class="option-card" data-step="sauce" data-value="Ketchup">
+                <img src="images/KETCHUP.png" alt="Ketchup">
+                <p>Ketchup</p>
+            </div>
+
+            <div class="option-card" data-step="sauce" data-value="Cheese">
+                <img src="images/CHEESE.png" alt="Cheese">
+                <p>Cheese</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 4: TOPPINGS -->
+    <div class="step disabled" data-step="topping">
+        <h3>Step 4: Toppings</h3>
+        <div class="options">
+            <div class="option-card" data-step="topping" data-value="Lettuce">
+                <img src="images/LETTUCE.png" alt="Lettuce">
+                <p>Lettuce</p>
+            </div>
+
+            <div class="option-card" data-step="topping" data-value="Corn">
+                <img src="images/CORN.png" alt="Corn">
+                <p>Corn</p>
+            </div>
+
+            <div class="option-card" data-step="topping" data-value="Mushroom">
+                <img src="images/MUSHROOM.png" alt="Mushroom">
+                <p>Mushroom</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- STEP 5: DRINK -->
+    <div class="step disabled" data-step="drink">
+        <h3>Step 5: Drink</h3>
+        <div class="options">
+            <div class="option-card" data-step="drink" data-value="Iced Tea">
+                <img src="images/ICED TEA.png" alt="Iced Tea">
+                <p>Iced Tea</p>
+            </div>
+
+            <div class="option-card" data-step="drink" data-value="Water">
+                <img src="images/WATER.png" alt="Water">
+                <p>Water</p>
+            </div>
+        </div>
+    </div>
+
+<!-- OPTIONAL PIN -->
+    <p class="optional-note">✨ Optional: Add a pin for customization</p>
+    <div class="pin-option">
+    <label>
+        <input type="checkbox" id="pinOption">
+        Add Custom Pin (+₱15)
+    </label>
+</div>
+
+<div class="quantity-box">
+    <label>Customer Name:</label><br>
+    <input type="text" id="customerName" placeholder="Enter name" required>
+</div>
+
+    <!-- QUANTITY -->
+    <div class="quantity-box">
+        <label>Quantity:</label>
+        <input type="number" id="quantity" min="1" max="2" value="1">
+    </div>
+
+    <!-- CONFIRM -->
+    <button class="confirm-btn" id="confirmBtn" disabled>
+        Confirm Order
+    </button>
+
+    <!-- RECEIPT -->
+    <div class="receipt-box" id="receipt"></div>
+
+</section>
+
+<div style="text-align:center; margin:3rem 0;">
+    <button class="confirm-btn" onclick="unlockAdmin()">Admin Access</button>
+</div>
+
+<section class="admin" id="adminSection" style="display:none;">
+    <h2 class="section-title">Admin Orders</h2>
+
+    <div class="admin-orders" id="adminOrders">
+        <p>No orders yet.</p>
+    </div>
+</section>
+
+<script>
+const order = {
+    rice: null,
+    main: null,
+    sauce: null,
+    topping: null,
+    drink: null,
+    price: 0
+};
+
+const steps = ["rice", "main", "sauce", "topping", "drink"];
+
+/* CLICK HANDLER */
+document.querySelectorAll(".option-card").forEach(card => {
+    card.addEventListener("click", () => {
+        const step = card.dataset.step;
+        const value = card.dataset.value;
+
+        document
+            .querySelectorAll(`.option-card[data-step="${step}"]`)
+            .forEach(c => c.classList.remove("selected"));
+
+        card.classList.add("selected");
+        order[step] = value;
+
+        if (step === "rice") {
+            order.price = parseInt(card.dataset.price);
+        }
+
+        unlockNext(step);
+        updateReceipt();
+        checkConfirm();
+        });
+});
+
+/* STEP UNLOCK */
+function unlockNext(step) {
+    const index = steps.indexOf(step);
+    if (index < steps.length - 1) {
+        const next = document.querySelector(
+            `.step[data-step="${steps[index + 1]}"]`
+        );
+        next.classList.remove("disabled");
+        next.classList.add("active");
+    }
+}
+
+/* RECEIPT */
+function updateReceipt() {
+    const qty = parseInt(document.getElementById("quantity").value) || 1;
+    const pinChecked = document.getElementById("pinOption").checked;
+    const pinPrice = pinChecked ? 15 : 0;
+    const total = (order.price * qty) + pinPrice;
+
+    document.getElementById("receipt").innerHTML = `
+        <h3>Order Summary</h3>
+        <p><strong>Name:</strong> ${document.getElementById("customerName").value || "-"}</p>
+        <p>Rice: ${order.rice || "-"}</p>
+        <p>Main: ${order.main || "-"}</p>
+        <p>Sauce: ${order.sauce || "-"}</p>
+        <p>Topping: ${order.topping || "-"}</p>
+        <p>Drink: ${order.drink || "-"}</p>
+        <p>Quantity: ${qty}</p>
+        ${pinChecked ? "<p>Pin: ₱15</p>" : ""}
+        <hr>
+        <strong>Total: ₱${total}</strong>
+    `;
+}
+
+/* CONFIRM ENABLE */
+function checkConfirm() {
+    const complete = steps.every(s => order[s]);
+    const nameFilled = document.getElementById("customerName").value.trim() !== "";
+
+    document.getElementById("confirmBtn").disabled = !(complete && nameFilled);
+}
+
+document.getElementById("customerName").addEventListener("input", checkConfirm);
+
+/* LIVE UPDATE */
+document.getElementById("quantity").addEventListener("input", () => {
+    const qtyInput = document.getElementById("quantity");
+    if (qtyInput.value > 3) qtyInput.value = 3;
+    if (qtyInput.value < 1) qtyInput.value = 1;
+    updateReceipt();
+});
+
+document.getElementById("confirmBtn").addEventListener("click", () => {
+
+    const name = document.getElementById("customerName").value.trim();
+    if (!name) return; // safety check
+
+    const adminOrders = document.getElementById("adminOrders");
+
+    if (adminOrders.innerText.includes("No orders")) {
+        adminOrders.innerHTML = "";
+    }
+
+    const qty = parseInt(document.getElementById("quantity").value);
+    const pinChecked = document.getElementById("pinOption").checked;
+    const total = (order.price * qty) + (pinChecked ? 15 : 0);
+
+    const orderHTML = `
+        <div>
+            <strong>${name}</strong><br>
+            Rice: ${order.rice}<br>
+            Main: ${order.main}<br>
+            Sauce: ${order.sauce}<br>
+            Topping: ${order.topping}<br>
+            Drink: ${order.drink}<br>
+            Quantity: ${qty}<br>
+            Pin: ${pinChecked ? "Yes (+₱15)" : "No"}<br>
+            <strong>Total: ₱${total}</strong>
+        </div>
+    `;
+
+    adminOrders.innerHTML += orderHTML;
+
+    resetBuilder();
+});
+
+document.getElementById("pinOption").addEventListener("change", updateReceipt);
+</script>
+
+<script>
+document.getElementById("quantity").addEventListener("input", () => {
+    const qtyInput = document.getElementById("quantity");
+    if (qtyInput.value > 3) qtyInput.value = 3;
+    if (qtyInput.value < 1) qtyInput.value = 1;
+    updateReceipt();
+});
+function resetBuilder() {
+
+    // Reset order data
+    order.rice = null;
+    order.main = null;
+    order.sauce = null;
+    order.topping = null;
+    order.drink = null;
+    order.price = 0;
+
+    // Remove selected styles
+    document.querySelectorAll(".option-card")
+        .forEach(card => card.classList.remove("selected"));
+
+    // Disable all steps
+    document.querySelectorAll(".step")
+        .forEach(step => {
+            step.classList.remove("active");
+            step.classList.add("disabled");
+        });
+
+    // Enable ONLY step 1
+    const firstStep = document.querySelector('.step[data-step="rice"]');
+    firstStep.classList.remove("disabled");
+    firstStep.classList.add("active");
+
+    // Reset inputs
+    document.getElementById("quantity").value = 1;
+    document.getElementById("customerName").value = "";
+    document.getElementById("pinOption").checked = false;
+
+    // Clear receipt
+    document.getElementById("receipt").innerHTML = "";
+
+    // Disable confirm button
+    document.getElementById("confirmBtn").disabled = true;
+}
+
+function unlockAdmin() {
+    const pin = prompt("Enter Admin PIN:");
+
+    if (pin === "1234") { // change this PIN
+        document.getElementById("adminSection").style.display = "block";
+        alert("Admin unlocked");
+    } else {
+        alert("Wrong PIN");
+    }
+}
+
+</script>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-center">
+
+        <h3 class="footer-name">Kain-LAB Co.</h3>
+        <p class="footer-tagline">Test the theory. Taste the results.</p>
+
+        <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank" aria-label="TikTok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+
+        <p class="footer-copy">
+            © 2026 Kain-LAB Co. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
